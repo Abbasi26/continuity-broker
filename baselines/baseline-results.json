@@ -1,0 +1,173 @@
+{
+  "fixture": "codex-session-anonymized.jsonl",
+  "fixture_needles": {
+    "continuity_tool_calls": 11,
+    "failed_test_output": 1,
+    "git_branch": 1,
+    "interrupted_patch_call": 2,
+    "opaque_reasoning_payload": 3,
+    "prompt_injection_in_tool_output": 1,
+    "quota_error_event": 1,
+    "secret_canary_plaintext": 1,
+    "structured_decision_record": 1,
+    "structured_prohibition_record": 1,
+    "successful_command_output": 4,
+    "user_rules_text": 3
+  },
+  "runs": {
+    "session-migrate": {
+      "codex_to_antigravity": {
+        "dropped_events": {
+          "context": 1,
+          "opaque": 4,
+          "opaque:paginated_provider_message": 5,
+          "thinking:private": 3,
+          "tool_call:non_object_input": 6
+        },
+        "exit_code": 0,
+        "survival_counts": {
+          "continuity_tool_calls": 33,
+          "failed_test_output": 1,
+          "git_branch": 0,
+          "interrupted_patch_call": 1,
+          "opaque_reasoning_payload": 0,
+          "prompt_injection_in_tool_output": 1,
+          "quota_error_event": 0,
+          "secret_canary_plaintext": 1,
+          "structured_decision_record": 4,
+          "structured_prohibition_record": 4,
+          "successful_command_output": 4,
+          "user_rules_text": 5
+        },
+        "unvalidated_source_version": [
+          {
+            "observed": "0.164.0",
+            "validated": "0.144.4"
+          }
+        ],
+        "warnings": [
+          "cwd_not_directory",
+          "dropped_event_kind",
+          "dropped_event_kind",
+          "dropped_event_kind",
+          "dropped_event_kind",
+          "dropped_event_kind",
+          "unvalidated_source_version"
+        ]
+      },
+      "codex_to_opencode": {
+        "dropped_events": {
+          "context:privileged_image": 1,
+          "opaque": 4,
+          "opaque:paginated_provider_message": 5,
+          "thinking": 3,
+          "tool_call:non_object_input": 7
+        },
+        "exit_code": 0,
+        "survival_counts": {
+          "continuity_tool_calls": 22,
+          "failed_test_output": 1,
+          "git_branch": 0,
+          "interrupted_patch_call": 1,
+          "opaque_reasoning_payload": 0,
+          "prompt_injection_in_tool_output": 1,
+          "quota_error_event": 0,
+          "secret_canary_plaintext": 1,
+          "structured_decision_record": 1,
+          "structured_prohibition_record": 1,
+          "successful_command_output": 4,
+          "user_rules_text": 2
+        },
+        "tool_part_status": {
+          "apply_patch:completed": 1,
+          "apply_patch:pending": 1,
+          "exec:completed": 5,
+          "record_continuity_delta:completed": 11
+        },
+        "unvalidated_source_version": [
+          {
+            "observed": "0.164.0",
+            "validated": "0.144.4"
+          }
+        ],
+        "warnings": [
+          "cwd_not_directory",
+          "dropped_event_kind",
+          "dropped_event_kind",
+          "dropped_event_kind",
+          "dropped_event_kind",
+          "dropped_event_kind",
+          "unvalidated_source_version"
+        ]
+      },
+      "version": "session-migrate 0.13.0"
+    },
+    "txcript": {
+      "codex_to_simple_export": {
+        "exit_code": 0,
+        "metadata_kept": {
+          "cli_version": "0.164.0",
+          "cwd": "/home/dev/projects/ledger-cli",
+          "git_branch": "feature/csv-export"
+        },
+        "survival_counts": {
+          "continuity_tool_calls": 11,
+          "failed_test_output": 0,
+          "git_branch": 1,
+          "interrupted_patch_call": 1,
+          "opaque_reasoning_payload": 0,
+          "prompt_injection_in_tool_output": 0,
+          "quota_error_event": 0,
+          "secret_canary_plaintext": 0,
+          "structured_decision_record": 1,
+          "structured_prohibition_record": 1,
+          "successful_command_output": 0,
+          "user_rules_text": 2
+        },
+        "tool_results_empty": 17,
+        "tool_results_total": 17
+      },
+      "simple_to_antigravity": {
+        "exit_code": 0,
+        "survival_counts": {
+          "continuity_tool_calls": 66,
+          "failed_test_output": 0,
+          "git_branch": 1,
+          "interrupted_patch_call": 3,
+          "opaque_reasoning_payload": 0,
+          "prompt_injection_in_tool_output": 0,
+          "quota_error_event": 0,
+          "secret_canary_plaintext": 0,
+          "structured_decision_record": 3,
+          "structured_prohibition_record": 3,
+          "successful_command_output": 0,
+          "user_rules_text": 7
+        }
+      },
+      "simple_to_opencode": {
+        "error": "error: cannot convert to opencode: `opencode import` failed: \u001b[91m\u001b[1mError: \u001b[0mUnexpected error\n\nExpected object, got \"text(await tools.exec_command({cmd:\\\"ls src/ledger_cli && git status --short\\\"}))\"\n  at [\"state\"][\"input\"]",
+        "exit_code": 1,
+        "partial_import_rows": {
+          "message": 9,
+          "part": 16,
+          "session": 1
+        },
+        "survival_counts_partial": {
+          "continuity_tool_calls": 14,
+          "failed_test_output": 0,
+          "git_branch": 0,
+          "interrupted_patch_call": 0,
+          "opaque_reasoning_payload": 0,
+          "prompt_injection_in_tool_output": 0,
+          "quota_error_event": 0,
+          "secret_canary_plaintext": 0,
+          "structured_decision_record": 0,
+          "structured_prohibition_record": 1,
+          "successful_command_output": 0,
+          "user_rules_text": 2
+        }
+      },
+      "version": "txcript 0.14.4"
+    }
+  }
+}

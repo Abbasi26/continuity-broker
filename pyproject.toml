@@ -1,0 +1,18 @@
+[project]
+name = "continuity-broker-spike"
+version = "0.1.0"
+description = "Feasibility spike for a provider-neutral Continuity Broker that hands coding-agent sessions between Codex, OpenCode and Antigravity."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = []
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
